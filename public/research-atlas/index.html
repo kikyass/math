@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="description" content="Source-linked mathematical discovery index, equation catalog, audit queue, and interactive research labs." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <title>Research Atlas v2 · Mathematics Audit Workspace</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="sidebar-top"><a class="brand" href="#/overview" aria-label="Research Atlas home">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="15" cy="19" r="10" stroke="currentColor" stroke-width="1.75"/><circle cx="25" cy="19" r="10" stroke="currentColor" stroke-width="1.75"/><path d="M20 6V33M8 30L32 8" stroke="currentColor" stroke-width="1.1" opacity=".6"/></svg></span>
+        <span><strong>Research Atlas</strong><small>MATHEMATICAL WORKSPACE</small></span>
+      </a><button class="icon-button mobile-close" id="mobile-close" aria-label="Close navigation">×</button></div>
+      <div class="workspace-chip"><span class="live-dot"></span><span>RESEARCH ARCHIVE</span><span class="chip-arrow">↗</span></div>
+      <nav id="nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer"><div class="footer-grid"><span>WORKSPACE MODE</span><strong>Read-only sources</strong></div><p>Research hypotheses and verified identities are kept distinct. Your review notes stay local.</p><a href="#/methodology" class="footer-link">Data integrity &amp; methodology ↗</a></div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <div class="main-column">
+      <header class="topbar"><div class="topbar-left"><button class="icon-button menu-button" id="menu-toggle" aria-label="Open menu">☰</button><div class="breadcrumb">HARMONIC RESEARCH <span>/</span> <strong id="breadcrumb-page">Overview</strong></div></div>
+      <div class="topbar-actions"><button type="button" class="global-search" id="global-search-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m15.5 15.5 5 5"/></svg> Search records <kbd>/</kbd></button><span class="topbar-divider"></span><a class="icon-button source-icon" href="https://docs.google.com/spreadsheets/d/1G6n0K36MF7uvAtsXb6rWCOPzeVVt-wCPWV820ExnIng/edit" target="_blank" rel="noopener noreferrer" title="Open source index" aria-label="Open master source">↗</a><div class="avatar" title="Research workspace">RA</div></div></header>
+      <main id="main" tabindex="-1"><div class="loading-screen"><div class="loading-orbit"></div><p>Opening research workspace…</p></div></main>
+      <footer class="main-footer"><span>RESEARCH ATLAS <span class="tiny-dot">•</span> SNAPSHOT 06 NOV 2026</span><span>Original spreadsheets preserved · Source-linked records · Private local notes</span></footer>
+    </div>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div><aside id="drawer" class="drawer" hidden aria-label="Record details" role="dialog" aria-modal="true"></aside>
+  <div id="modal-root"></div><div id="toast-root" aria-live="polite"></div>
+  <script src="./assets/labs.js" defer></script>
+  <script src="./assets/figure-studio.js" defer></script>
+  <script src="./assets/research-network.js" defer></script>
+  <script src="./assets/verification-bench.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
+

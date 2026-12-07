@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="An interactive textbook about mathematical structure, reversible transforms, error bounds, and ongoing data-compression research by Johnny Lee Dang.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mathematics of Compression — an interactive textbook">
+  <meta property="og:description" content="Explore reversible transforms, explicit error bounds, and measured research through short lessons and hands-on labs.">
+  <meta property="og:url" content="https://math.johnny13tl.workers.dev/">
+  <link rel="canonical" href="https://math.johnny13tl.workers.dev/">
+  <link rel="icon" type="image/svg+xml" href="/mark.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Mathematics of Compression — an interactive textbook</title>
+  <script>try{if(localStorage.getItem('mathbook-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(_){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#reader">Skip to lesson</a>
+  <div class="book-shell">
+    <aside class="side-panel" id="side-panel" aria-label="Textbook contents">
+      <a class="brand" href="/" aria-label="Mathematics of Compression home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M8 29.5 20.8 8l13.2 21.5H8Z"/><path d="M14.5 24.5h14M21 8v24"/></svg></span>
+        <span class="brand-copy"><strong>Mathematics</strong><span>of compression</span></span>
+      </a>
+      <div class="author-chip"><span class="author-dot"></span><span>Research notes by<br><strong>Johnny Lee Dang</strong></span></div>
+      <div class="contents-label">THE TEXTBOOK</div>
+      <nav class="chapter-nav" id="chapter-nav" aria-label="Chapters"></nav>
+      <div class="sidebar-bottom">
+        <a class="archive-link" href="/research-atlas/">
+          <span class="archive-icon" aria-hidden="true">↗</span>
+          <span><strong>Research Atlas</strong><small>Open the interactive index</small></span>
+        </a>
+        <p class="sidebar-note">A living research notebook.<br>Results are scoped to their stated evidence.</p>
+      </div>
+    </aside>
+
+    <div class="book-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open contents" aria-expanded="false">☰</button>
+          <div class="crumb"><span>TEXTBOOK</span><i>/</i><strong id="crumb-title">Start here</strong></div>
+        </div>
+        <div class="topbar-tools">
+          <label class="search-box" for="site-search"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="Find a lesson or idea" autocomplete="off"><kbd>Ctrl K</kbd></label>
+          <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"><span aria-hidden="true">◐</span></button>
+        </div>
+        <div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+      </header>
+
+      <div class="reading-track" aria-label="Reading progress"><div class="reading-fill" id="reading-fill"></div></div>
+
+      <main class="reader" id="reader" tabindex="-1">
+        <article class="lesson-page" id="lesson-page">
+          <div class="lesson-kicker"><span class="kicker-number">01</span><span>FOUNDATIONS</span><span class="kicker-rule"></span><span>8 MIN READ</span></div>
+          <h1>When does a pattern become a shorter description?</h1>
+          <p class="lesson-deck">Compression starts with a choice of representation. The mathematics asks which structure can be removed, which information must be preserved, and what evidence would justify the result.</p>
+          <div class="hero-note"><span class="note-glyph">Δ</span><div><strong>A useful distinction</strong><p>An invertible transform can rearrange information. A coding method must still represent the transformed values, parameters, and framing in fewer bits to make a file smaller.</p></div></div>
+          <p>Use the contents to move between short lessons and research notes. The two labs let you change a sequence and see an error bound directly. The research summaries keep prototype findings beside the limits of each study.</p>
+          <p><a class="inline-link" href="/research-atlas/">Open the Research Atlas</a> to browse the existing source-linked index and its browser-local review tools.</p>
+        </article>
+      </main>
+      <noscript><div class="noscript-note">This textbook uses JavaScript for lesson navigation and its interactive labs. The research source notes remain available on the <a href="/sources/">source guide</a>.</div></noscript>
+
+      <footer class="lesson-footer">
+        <div class="footer-meta"><span>MATHEMATICS OF COMPRESSION</span><span>Research, examples, and evidence limits</span></div>
+        <div class="chapter-controls">
+          <button class="mark-done" id="mark-done" type="button"><span aria-hidden="true">✓</span><span id="done-label">Mark lesson complete</span></button>
+          <div class="prev-next"><button id="prev-chapter" type="button" aria-label="Previous lesson">← <span>Previous</span></button><button id="next-chapter" type="button">Next lesson <span aria-hidden="true">→</span></button></div>
+        </div>
+        <div class="fine-print"><span>Independent research · prototype results are labeled as such.</span><a href="/sources/">Sources and study notes</a></div>
+      </footer>
+    </div>
+  </div>
+  <div class="mobile-shade" id="mobile-shade" hidden></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
